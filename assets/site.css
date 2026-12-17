@@ -138,3 +138,5 @@ label.f input{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid #B9C
 .search-results span{display:block;margin-top:3px;font-size:14px;line-height:1.45;color:#4A5B6C}
 .search-hint{margin:0;padding:16px 20px;font-size:14px;color:#6B7B8C}
 @media (max-width: 600px){ .search-open span{display:none} .search-open{padding:5px 8px} }
+
+@media (max-width: 720px){ .strip-div{display:none} }
