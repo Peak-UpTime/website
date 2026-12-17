@@ -17,8 +17,8 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=9bd932afff">
-<script src="/assets/site.js?v=7770433ac3" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=742af7ef80">
+<script src="/assets/site.js?v=09d015c64f" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -49,77 +49,83 @@
 </section>
 <section style="background: #F5F8FA">
 <div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 96px">
-<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="#" style="background: #1F3A56; color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 18px; border-radius: 999px">All</a><a href="#" style="background: #fff; color: #1F3A56; text-decoration: none; font-size: 14px; font-weight: 600; padding: 9px 17px; border-radius: 999px; border: 1px solid #B9C6D2">Guides &amp; whitepapers</a><a href="#" style="background: #fff; color: #1F3A56; text-decoration: none; font-size: 14px; font-weight: 600; padding: 9px 17px; border-radius: 999px; border: 1px solid #B9C6D2">Blog</a><a href="#" style="background: #fff; color: #1F3A56; text-decoration: none; font-size: 14px; font-weight: 600; padding: 9px 17px; border-radius: 999px; border: 1px solid #B9C6D2">Quick guides</a><a href="#" style="background: #fff; color: #1F3A56; text-decoration: none; font-size: 14px; font-weight: 600; padding: 9px 17px; border-radius: 999px; border: 1px solid #B9C6D2">Case studies</a></div>
+<div class="chips" role="group" aria-label="Filter resources"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="guides" aria-pressed="false">Guides &amp; whitepapers</button><button type="button" data-filter="blog" aria-pressed="false">Blog</button><button type="button" data-filter="quick" aria-pressed="false">Quick guides</button></div>
 <div style="margin-top: 32px; background: #1F3A56; color: #fff; border-radius: 18px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0"><div style="color: #5FD0CE; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Featured whitepaper</div><h2 style="margin: 12px 0 0; font-size: 36px; line-height: 1.15">The Tools You Didn’t Approve Are Already In Your Data</h2><p style="margin: 12px 0 0; color: #C9D6E3; font-size: 17px">Where shadow AI is exposing your business, backed by IBM, Verizon and Fortinet research, and the governance steps to take first.</p></div>
-<div style="flex: 1 1 220px"><a href="/ai-security/#download" style="background: #F28C28; color: #13263A; font-weight: 600; text-decoration: none; padding: 16px 26px; border-radius: 8px">Download the PDF</a></div>
+<div style="flex: 1 1 220px"><a href="/resources/shadow-ai-whitepaper/" style="background: #F28C28; color: #13263A; font-weight: 600; text-decoration: none; padding: 16px 26px; border-radius: 8px">Get the whitepaper</a></div>
 </div>
-<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<a href="/resources/beyond-the-server-room/" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
+<div class="res-grid"><a href="/resources/beyond-the-server-room/" data-cat="guides" class="res-card">
 <div style="height: 8px; background: #1F3A56"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F3A56">Guide · Cloud</span>
 <h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">Beyond the Server Room: The Real Benefits of Moving Workloads to the Cloud</h3>
 <p style="margin: 0; font-size: 15px; color: #4A5B6C">Licensing, security, updates and agility: what changes when your servers move to the cloud.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the guide →</span>
-</div>
-</a>
-<a href="#" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the guide &rarr;</span>
+</div></a>
+<a href="/resources/ai-security-governance-whitepaper/" data-cat="guides" class="res-card">
 <div style="height: 8px; background: #F28C28"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A4B0F">Infographic · Download</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A4B0F">Whitepaper · AI</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">Secure the Foundation. Then Deploy AI.</h3>
+<p style="margin: 0; font-size: 15px; color: #4A5B6C">Why data security and governance have to come before any AI rollout, and how to get there.</p>
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the whitepaper &rarr;</span>
+</div></a>
+<a href="/downloads/look-before-you-leap.pdf" target="_blank" rel="noopener" data-cat="guides" class="res-card">
+<div style="height: 8px; background: #F28C28"></div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A4B0F">Infographic · AI</span>
 <h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">AI Data Security: Look Before You Leap</h3>
 <p style="margin: 0; font-size: 15px; color: #4A5B6C">A one-page guide to why data governance comes before any AI rollout.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the PDF →</span>
-</div>
-</a>
-<a href="#" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Download PDF · 1 page &rarr;</span>
+</div></a>
+<a href="/downloads/ai-game-plan-workshop.pdf" target="_blank" rel="noopener" data-cat="guides" class="res-card">
+<div style="height: 8px; background: #2CA6A4"></div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #0E6866">Brochure · AI</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">AI Game Plan Workshop</h3>
+<p style="margin: 0; font-size: 15px; color: #4A5B6C">Turn AI curiosity into two or three ranked, budget-ready use cases and a 90-day plan.</p>
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Download PDF · 2 pages &rarr;</span>
+</div></a>
+<a href="/resources/white-glove-transition/" data-cat="guides" class="res-card">
 <div style="height: 8px; background: #2CA6A4"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #0E6866">Guide · Communications</span>
 <h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">White-Glove Transition: moving from premise phones to the cloud</h3>
-<p style="margin: 0; font-size: 15px; color: #4A5B6C">How we move teams off MiVoice Connect and other on-prem systems to 8x8.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the guide →</span>
-</div>
-</a>
-<a href="/resources/leaving-mivoice-connect/" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
-<div style="height: 8px; background: #2CA6A4"></div>
+<p style="margin: 0; font-size: 15px; color: #4A5B6C">How we move teams off MiVoice Connect to 8x8, start to finish, for one fixed fee.</p>
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the guide &rarr;</span>
+</div></a>
+<a href="/resources/leaving-mivoice-connect/" data-cat="blog" class="res-card">
+<div style="height: 8px; background: #F28C28"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #0E6866">Blog · Communications</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A4B0F">Blog · Communications</span>
 <h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">Leaving MiVoice Connect: what a cloud phone migration really looks like</h3>
 <p style="margin: 0; font-size: 15px; color: #4A5B6C">Timeline, number porting, training and the questions to ask before you sign.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Read the post →</span>
-</div>
-</a>
-<a href="/resources/the-patching-gap/" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Read the post &rarr;</span>
+</div></a>
+<a href="/resources/the-patching-gap/" data-cat="blog" class="res-card">
 <div style="height: 8px; background: #1F3A56"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F3A56">Blog · Security</span>
 <h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">The patching gap: why third-party apps are your biggest blind spot</h3>
-<p style="margin: 0; font-size: 15px; color: #4A5B6C">Windows updates aren’t enough. Here’s what attackers go after instead.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Read the post →</span>
-</div>
-</a>
-<a href="#" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
+<p style="margin: 0; font-size: 15px; color: #4A5B6C">Windows updates aren&#x27;t enough. Here&#x27;s what attackers go after instead.</p>
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Read the post &rarr;</span>
+</div></a>
+<a href="/downloads/application-patching-add-on.pdf" target="_blank" rel="noopener" data-cat="quick" class="res-card">
 <div style="height: 8px; background: #1F3A56"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F3A56">Quick guide · Communications</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">8x8 Agent Workspace quick-start</h3>
-<p style="margin: 0; font-size: 15px; color: #4A5B6C">The essentials for contact center agents, on one printable page.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Get the guide →</span>
-</div>
-</a>
-<a href="/resources/category-2-erate-step-by-step/" style="background: #fff; border: 1px solid #DCE4EB; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F3A56">Quick guide · Managed IT</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">Application Patching: Desktop Support add-on</h3>
+<p style="margin: 0; font-size: 15px; color: #4A5B6C">Keep Chrome, Adobe, Zoom, Java and other everyday apps patched, with a monthly report.</p>
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Download PDF · 1 page &rarr;</span>
+</div></a>
+<a href="/resources/category-2-erate-step-by-step/" data-cat="blog" class="res-card">
 <div style="height: 8px; background: #F28C28"></div>
 <div style="padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A4B0F">Blog · Public sector</span>
 <h3 style="margin: 0; font-size: 21px; line-height: 1.25; color: #13263A">What a Category 2 E-Rate project looks like, step by step</h3>
 <p style="margin: 0; font-size: 15px; color: #4A5B6C">From Form 470 to installation, what districts and libraries should expect.</p>
-<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Read the post →</span>
-</div>
-</a>
-</div>
-<div style="margin-top: 20px; border: 2px dashed #B9C6D2; border-radius: 14px; padding: 28px; color: #4A5B6C; font-size: 15px"><strong style="color: #13263A">Case study slot:</strong> [Client story: the problem, what Peak did, and the result, ideally with one number.]</div>
+<span style="margin-top: auto; padding-top: 8px; color: #0E6866; font-weight: 600; font-size: 15px">Read the post &rarr;</span>
+</div></a></div>
 </div>
 </section>
 

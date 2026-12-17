@@ -21,4 +21,15 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   }
+
+  var chips = document.querySelectorAll('.chips button');
+  chips.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+      document.querySelectorAll('.res-card').forEach(function (card) {
+        card.hidden = !(f === 'all' || card.getAttribute('data-cat') === f);
+      });
+    });
+  });
 })();
