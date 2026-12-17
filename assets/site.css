@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F28C28;outline-offset:2p
 .site-header.open .menu-toggle span:nth-child(2){opacity:0}
 .site-header.open .menu-toggle span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
 
-@media (max-width: 900px){
+@media (max-width: 1120px){
   .menu-toggle{display:flex}
   .site-header .site-nav,.site-header .header-cta{display:none!important}
   .site-header.open .site-nav{display:flex!important;flex-direction:column;gap:0!important;width:100%;order:3;padding-top:8px;border-top:1px solid rgba(255,255,255,.12)}
