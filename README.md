@@ -9,3 +9,5 @@ The Peak UpTime website. Plain HTML and CSS, hosted on Netlify.
 - Forms are handled by Netlify Forms. Submissions appear in the Netlify dashboard under Forms, and email notifications are set there.
 
 Any change merged to the `main` branch goes live automatically.
+
+This repository is public. Never commit passwords, API keys, customer data or form submissions to it.
