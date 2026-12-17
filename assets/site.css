@@ -2,7 +2,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff}
-body,input,select,textarea,button{font-feature-settings:"calt" 0} /* keep "8x8" from turning into 8×8 */
+*{font-feature-settings:"calt" 0!important} /* keep "8x8" from turning into 8×8 */
 img{max-width:100%}
 a{color:#1F3A56}
 a:hover{color:#0E6866}
