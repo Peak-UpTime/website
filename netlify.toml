@@ -15,3 +15,23 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/downloads/shadow-ai-whitepaper.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/downloads/ai-security-governance-whitepaper.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/downloads/white-glove-transition-service.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/downloads/beyond-the-server-room.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
