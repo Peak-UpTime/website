@@ -1,0 +1,26 @@
+# Peak UpTime
+
+> Peak UpTime (legal name Peak Methods, Inc.) is a managed IT services provider headquartered in Tulsa, Oklahoma, with offices in Tulsa, Oklahoma City, Kansas City and Dallas, serving North America since 1984. It provides managed IT and help desk, enterprise cloud, network security, cloud communications, AI security and public-sector (E-Rate and cooperative contract) services, with 24x7 support.
+
+Contact: sales@peakuptime.com, 918.585.8488. Support: help@peakuptime.com, 800.797.8388.
+
+## Services
+
+- [Managed IT & Help Desk](https://www.peakuptime.com/managed-it/): Per-user desktop support, patching, proactive monitoring, virtual CIO; 24x7 in-house help desk.
+- [Peak Elevate Cloud](https://www.peakuptime.com/cloud/): IaaS, cloud backup, disaster recovery, virtual desktops, object storage, Microsoft 365 backup and private AI compute in Indianapolis, Philadelphia and Hillsboro, OR data centers.
+- [Network & Security](https://www.peakuptime.com/network-security/): Network design and management, firewalls, Wi-Fi, EDR, MDR, 24x7 SOC, SIEM and security assessments.
+- [Cloud Communications](https://www.peakuptime.com/communications/): UCaaS, contact center, AI receptionists and agents, White-Glove Transition off premise phone systems.
+- [Ascend AI suite](https://www.peakuptime.com/ai-security/): Shadow AI discovery, AI data governance, security enforcement and private AI compute.
+- [Public Sector](https://www.peakuptime.com/public-sector/): E-Rate Category 2 (SPIN 143031547) nationwide; GSA, NASPO ValuePoint, OMNIA Partners, TIPS and Texas DIR cooperative contracts.
+
+## Company
+
+- [About Peak UpTime](https://www.peakuptime.com/about/): Leadership, CRN awards, offices and data centers.
+- [Technology partners](https://www.peakuptime.com/partners/): Platforms Peak UpTime designs, sells and supports.
+
+## Guides and articles
+
+- [What a Category 2 E-Rate project looks like, step by step](https://www.peakuptime.com/resources/category-2-erate-step-by-step/): From Form 470 to installation, what districts and libraries should expect.
+- [The patching gap: why third-party apps are your biggest blind spot](https://www.peakuptime.com/resources/the-patching-gap/): Windows updates aren't enough. Here's what attackers go after instead.
+- [Leaving MiVoice Connect: what a cloud phone migration really looks like](https://www.peakuptime.com/resources/leaving-mivoice-connect/): Timeline, number porting, training and the questions to ask before you sign.
+- [Beyond the Server Room: The Real Benefits of Moving Workloads to the Cloud](https://www.peakuptime.com/resources/beyond-the-server-room/): Licensing, security, updates and agility: what changes when your servers move to the cloud.
