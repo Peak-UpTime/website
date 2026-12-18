@@ -147,6 +147,8 @@ label.f input{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid #B9C
 @media (max-width: 600px){ .search-open span{display:none} .search-open{padding:5px 8px} }
 
 @media (max-width: 720px){ .strip-div{display:none} }
+.headshot-link{display:block;border-radius:14px;transition:transform .15s,box-shadow .15s}
+.headshot-link:hover,.headshot-link:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,38,58,.18)}
 
 .faq-grid{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px 40px}
 .faq-item{border-top:1px solid #DCE4EB;padding-top:20px}
