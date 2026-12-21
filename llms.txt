@@ -1,6 +1,6 @@
 # Peak UpTime
 
-> Peak UpTime (legal name Peak Methods, Inc.) is a managed IT services provider headquartered in Tulsa, Oklahoma, with offices in Tulsa, Oklahoma City, Kansas City and Dallas, serving North America since 1984. It provides managed IT and help desk, enterprise cloud, network security, cloud communications, AI security and public-sector (E-Rate and cooperative contract) services, with 24x7 support.
+> Peak UpTime (legal name Peak Methods, Inc.) is a managed IT services provider headquartered in Tulsa, Oklahoma, with local teams in Tulsa, Oklahoma City, Kansas City and Dallas, serving North America since 1984. It provides managed IT and help desk, enterprise cloud, network security, cloud communications, AI security and public-sector (E-Rate and cooperative contract) services, with 24x7 support.
 
 Contact: sales@peakuptime.com, 918.585.8488. Support: help@peakuptime.com, 800.797.8388.
 
@@ -15,8 +15,15 @@ Contact: sales@peakuptime.com, 918.585.8488. Support: help@peakuptime.com, 800.7
 
 ## Company
 
-- [About Peak UpTime](https://www.peakuptime.com/about/): Leadership, CRN awards, offices and data centers.
+- [About Peak UpTime](https://www.peakuptime.com/about/): Leadership, CRN awards, local teams and data centers.
 - [Technology partners](https://www.peakuptime.com/partners/): Platforms Peak UpTime designs, sells and supports.
+
+## Local teams
+
+- [Tulsa: Managed IT](https://www.peakuptime.com/tulsa-managed-it/): Tulsa’s IT team since 1984. In-house help desk, 24x7 support, security, cloud and phones, with predictable per-user pricing. Book an assessment. Call 918.585.8488.
+- [Oklahoma City: Networking & public sector](https://www.peakuptime.com/oklahoma-city-it-services/): Networks, Wi-Fi, firewalls and managed IT for Oklahoma City businesses, schools and agencies. E-Rate Category 2 and cooperative contracts. Call 800.797.8388.
+- [Kansas City: Cloud, backup & disaster recovery](https://www.peakuptime.com/kansas-city-cloud-services/): Cloud hosting, backup, disaster recovery and managed IT for Kansas City organizations. Three U.S. data centers, 24x7 support, predictable cost. Call 800.797.8388.
+- [Dallas: Business phones & contact center](https://www.peakuptime.com/dallas-business-phone-systems/): Cloud phones, contact center and AI receptionist for Dallas-Fort Worth businesses. Keep your numbers and get support from the team that moved you. Call 800.797.8388.
 
 ## Guides and articles
 
