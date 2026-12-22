@@ -150,6 +150,9 @@ label.f input{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid #B9C
 .headshot-link{display:block;border-radius:14px;transition:transform .15s,box-shadow .15s}
 .headshot-link:hover,.headshot-link:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,38,58,.18)}
 
+.city-card{transition:border-color .15s,box-shadow .15s,transform .15s}
+.city-card:hover,.city-card:focus-visible{border-color:#2CA6A4!important;box-shadow:0 8px 20px rgba(19,38,58,.1);transform:translateY(-2px)}
+
 .faq-grid{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px 40px}
 .faq-item{border-top:1px solid #DCE4EB;padding-top:20px}
 .faq-item h3{margin:0;font-size:19px;line-height:1.3;color:#13263A}
